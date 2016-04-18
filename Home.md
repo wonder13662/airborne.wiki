@@ -1,6 +1,6 @@
 Welcome to the airborne wiki!
 
-Airborne help developers to build simple table and list UI template with just a few lines of codes.
+Airborne helps developers to build simple table and list UI template with just a few lines of codes.
 These templates are using in http://magendas.com.
 
 1. LIST
